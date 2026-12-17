@@ -1,3 +1,1 @@
-[[index.html](https://github.com/user-attachments/files/36510720/index.html)
-<!DOCTYPE html><html><head><link href="./css/main.css" rel="stylesheet" /><title>Document</title></head><body><div class="v4009_207"><div class="v4009_208"></div></div></body></html>
-](https://www.figma.com/design/KwBeAFP3n7SWQAt8oFObDc/Untitled--Copy---Copy---Copy---Copy---Copy---Copy---Copy---Copy-?node-id=10015-27&t=TyYLT1MbN6irh7jA-1)
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://embed.figma.com/proto/KwBeAFP3n7SWQAt8oFObDc/Untitled--Copy---Copy---Copy---Copy---Copy---Copy---Copy---Copy-?node-id=4011-719&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10013%3A27&embed-host=share" allowfullscreen></iframe>
